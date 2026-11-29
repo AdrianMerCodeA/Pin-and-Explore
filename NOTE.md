@@ -1,12 +1,10 @@
 # Pin and Explore
 
-html/css web for group 3
-
-## Open the site
+# html/css web of group 3
 
 Open `index.html` this is the home page and default
 
-## Pages
+# Pages
 
 - `index.html` — home
 - `explore.html` — world map with links to continents
